@@ -1,0 +1,43 @@
+body{
+    font-family: Tahoma;
+    margin:0;
+    background:#0d2b45;
+    color:white;
+    text-align:center;
+}
+
+header{
+    background:#174a7a;
+    padding:20px;
+}
+
+.search{
+    margin:20px;
+}
+
+input{
+    padding:10px;
+    width:280px;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    padding:10px 15px;
+    background:#ffd700;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+table{
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    color:black;
+}
+
+td,th{
+    border:1px solid #ddd;
+    padding:10px;
+}
